@@ -1,0 +1,13 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@luuux/protobuf": "file:../libs/library.har",
+    "long": "^5.2.1"
+  }
+}
+
