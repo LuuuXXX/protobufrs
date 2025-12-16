@@ -3,8 +3,20 @@
   "version": "1.0.0",
   "description": "高性能版本 protobuf, 编解码模块由 Rust 重新实现.",
   "types": "src/main/ets/index.d.ts",
-  "main": "src/main/ets/index.js",
+  "main": "src/main/ets/dist/protobuf.js",
+  "type": "module",
   "author": "luuux",
-  "license": "Apache-2.0",
-  "dependencies": {}
+  "license":  "Apache-2.0",
+  "dependencies": {
+    "@protobufjs/utf8": "^1.1.0",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@types/node": ">=13.7.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/base64": "^1.1.2",
+    "long": "^5.2.1",
+    "@protobufjs/aspromise": "^1.1.2",
+    "buffer": "^6.0.3"
+  }
 }
